@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="6bd534dcc15c4e1a91361ae5483ae9d3" Name="Diagram1">
+        <EntityTypeShape EntityType="GestionPrestamosEquiposModel.Administrador" Width="1.5" PointX="5.25" PointY="8.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="GestionPrestamosEquiposModel.CargosEmpleados" Width="1.5" PointX="0.75" PointY="8.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="GestionPrestamosEquiposModel.Empleados" Width="1.5" PointX="3" PointY="8" IsExpanded="true" />
+        <EntityTypeShape EntityType="GestionPrestamosEquiposModel.Equipos" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="GestionPrestamosEquiposModel.EstadoEquipo" Width="1.5" PointX="0.75" PointY="1.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="GestionPrestamosEquiposModel.Prestamos" Width="1.5" PointX="5.25" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="GestionPrestamosEquiposModel.TipoEquipos" Width="1.5" PointX="0.75" PointY="5.5" IsExpanded="true" />
+        <AssociationConnector Association="GestionPrestamosEquiposModel.FK_Empleado" ManuallyRouted="false" />
+        <AssociationConnector Association="GestionPrestamosEquiposModel.FK_Cargo" ManuallyRouted="false" />
+        <AssociationConnector Association="GestionPrestamosEquiposModel.FK_enlaceEmpleadoPrestamo" ManuallyRouted="false" />
+        <AssociationConnector Association="GestionPrestamosEquiposModel.FK_enlaceEquipoPrestamo" ManuallyRouted="false" />
+        <AssociationConnector Association="GestionPrestamosEquiposModel.RelacionEquipo_TipoEquipo" ManuallyRouted="false" />
+        <AssociationConnector Association="GestionPrestamosEquiposModel.RelacionEstadoEquipos" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

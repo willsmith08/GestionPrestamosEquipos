@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\EntityFramework.6.5.1\build\EntityFramework.props" Condition="Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{9B57EA1B-B50F-4C8A-AF1E-315B8E0EB84E}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>GestionPrestamosEquipos</RootNamespace>
+    <AssemblyName>GestionPrestamosEquipos</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>C:\Users\Dell\GPE\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>1</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>1-dcde63cc.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>9CA7606DB5DE04EE2D57DF4C0863F3273AFD3F8E</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>GestionPrestamosEquipos_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>true</SignManifests>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.ServiceProcess" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Business\CargosService.cs" />
+    <Compile Include="Business\DevolucionesService.cs" />
+    <Compile Include="Business\EmailService.cs" />
+    <Compile Include="Business\EmpleadoService.cs" />
+    <Compile Include="Business\EquiposService.cs" />
+    <Compile Include="Business\EstadoService.cs" />
+    <Compile Include="Business\PrestamosService.cs" />
+    <Compile Include="Business\TiposEquiposService.cs" />
+    <Compile Include="ControllerUsers\DevolucionesControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ControllerUsers\DevolucionesControl.Designer.cs">
+      <DependentUpon>DevolucionesControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ControllerUsers\EmpleadosControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ControllerUsers\EmpleadosControl.Designer.cs">
+      <DependentUpon>EmpleadosControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ControllerUsers\empleados_reg_edit\EmpleadoEditControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ControllerUsers\empleados_reg_edit\EmpleadoEditControl.Designer.cs">
+      <DependentUpon>EmpleadoEditControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ControllerUsers\empleados_reg_edit\EmpleadoRegControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ControllerUsers\empleados_reg_edit\EmpleadoRegControl.Designer.cs">
+      <DependentUpon>EmpleadoRegControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ControllerUsers\EquiposControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ControllerUsers\EquiposControl.Designer.cs">
+      <DependentUpon>EquiposControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ControllerUsers\prestamos_moraDtGV_reg\DtGVEmpleadosMoraControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ControllerUsers\prestamos_moraDtGV_reg\DtGVEmpleadosMoraControl.Designer.cs">
+      <DependentUpon>DtGVEmpleadosMoraControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ControllerUsers\prestamos_moraDtGV_reg\DtGVHistorialControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ControllerUsers\prestamos_moraDtGV_reg\DtGVHistorialControl.Designer.cs">
+      <DependentUpon>DtGVHistorialControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ControllerUsers\PrestamosControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ControllerUsers\PrestamosControl.Designer.cs">
+      <DependentUpon>PrestamosControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ControllerUsers\prestamos_moraDtGV_reg\RegistroPrestamoControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ControllerUsers\prestamos_moraDtGV_reg\RegistroPrestamoControl.Designer.cs">
+      <DependentUpon>RegistroPrestamoControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Data\Administrador.cs">
+      <DependentUpon>ContextoGPE.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Data\CargosEmpleados.cs">
+      <DependentUpon>ContextoGPE.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Data\ContextoGPE.Context.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ContextoGPE.Context.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Data\ContextoGPE.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ContextoGPE.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Data\ContextoGPE.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ContextoGPE.edmx</DependentUpon>
+    </Compile>
+    <Compile Include="Data\Empleados.cs">
+      <DependentUpon>ContextoGPE.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Data\Equipos.cs">
+      <DependentUpon>ContextoGPE.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Data\EstadoEquipo.cs">
+      <DependentUpon>ContextoGPE.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Data\Prestamos.cs">
+      <DependentUpon>ContextoGPE.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Data\TipoEquipos.cs">
+      <DependentUpon>ContextoGPE.tt</DependentUpon>
+    </Compile>
+    <Compile Include="DTOModels\EmpleadosDTO.cs" />
+    <Compile Include="DTOModels\EquiposDTO.cs" />
+    <Compile Include="DTOModels\MensajesCorreos.cs" />
+    <Compile Include="DTOModels\PrestamosDTO.cs" />
+    <Compile Include="Forms\FormMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FormMain.Designer.cs">
+      <DependentUpon>FormMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FormValidarCodigo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FormValidarCodigo.Designer.cs">
+      <DependentUpon>FormValidarCodigo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="ControllerUsers\DevolucionesControl.resx">
+      <DependentUpon>DevolucionesControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ControllerUsers\EmpleadosControl.resx">
+      <DependentUpon>EmpleadosControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ControllerUsers\empleados_reg_edit\EmpleadoEditControl.resx">
+      <DependentUpon>EmpleadoEditControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ControllerUsers\empleados_reg_edit\EmpleadoRegControl.resx">
+      <DependentUpon>EmpleadoRegControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ControllerUsers\EquiposControl.resx">
+      <DependentUpon>EquiposControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ControllerUsers\prestamos_moraDtGV_reg\DtGVEmpleadosMoraControl.resx">
+      <DependentUpon>DtGVEmpleadosMoraControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ControllerUsers\prestamos_moraDtGV_reg\DtGVHistorialControl.resx">
+      <DependentUpon>DtGVHistorialControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ControllerUsers\PrestamosControl.resx">
+      <DependentUpon>PrestamosControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ControllerUsers\prestamos_moraDtGV_reg\RegistroPrestamoControl.resx">
+      <DependentUpon>RegistroPrestamoControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\FormMain.resx">
+      <DependentUpon>FormMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\FormValidarCodigo.resx">
+      <DependentUpon>FormValidarCodigo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EntityDeploy Include="Data\ContextoGPE.edmx">
+      <Generator>EntityModelCodeGenerator</Generator>
+      <LastGenOutput>ContextoGPE.Designer.cs</LastGenOutput>
+    </EntityDeploy>
+    <None Include="Data\ContextoGPE.edmx.diagram">
+      <DependentUpon>ContextoGPE.edmx</DependentUpon>
+    </None>
+    <None Include="GestionPrestamosEquipos_TemporaryKey.pfx" />
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.8">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.8 %28x86 y x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="1-dcde63cc.ico" />
+    <Content Include="Data\ContextoGPE.Context.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <LastGenOutput>ContextoGPE.Context.cs</LastGenOutput>
+      <DependentUpon>ContextoGPE.edmx</DependentUpon>
+    </Content>
+    <Content Include="Data\ContextoGPE.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>ContextoGPE.edmx</DependentUpon>
+      <LastGenOutput>ContextoGPE.cs</LastGenOutput>
+    </Content>
+    <Content Include="imgs\flechaHaciaDerecha.png" />
+    <Content Include="imgs\imgAdmin1.png" />
+    <Content Include="imgs\imgAdmin2.png" />
+    <Content Include="imgs\imgReloj.png" />
+    <Content Include="imgs\signoMas.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Este proyecto hace referencia a los paquetes NuGet que faltan en este equipo. Use la restauración de paquetes NuGet para descargarlos. Para obtener más información, consulte http://go.microsoft.com/fwlink/?LinkID=322105. El archivo que falta es {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.5.1\build\EntityFramework.props'))" />
+    <Error Condition="!Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.5.1\build\EntityFramework.targets'))" />
+  </Target>
+  <Import Project="..\packages\EntityFramework.6.5.1\build\EntityFramework.targets" Condition="Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.targets')" />
+</Project>
